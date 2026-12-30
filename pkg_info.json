@@ -1,0 +1,8 @@
+{
+  "filename": "MafH5.gnomAD.v4.0.GRCh38_3.19.0.tar.gz",
+  "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
+  "package": "MafH5.gnomAD.v4.0.GRCh38",
+  "source_ver": "src/contrib/MafH5.gnomAD.v4.0.GRCh38_3.19.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/MafH5.gnomAD.v4.0.GRCh38_3.19.0.tar.gz",
+  "version": "3.19.0"
+}
